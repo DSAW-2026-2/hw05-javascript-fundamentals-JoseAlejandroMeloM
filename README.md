@@ -2,6 +2,10 @@
 
 **Week 5 · DSAW · Universidad de La Sabana**
 
+## Deployment
+
+🔗 [Ver ConectaNegocio en GitHub Pages](https://dsaw-2026-2.github.io/hw05-javascript-fundamentals-JoseAlejandroMeloM/)
+
 ## Objective
 
 Add real interactivity to your project page using **vanilla JavaScript** — no libraries, no frameworks.
