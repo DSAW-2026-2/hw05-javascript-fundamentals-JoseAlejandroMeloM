@@ -2,6 +2,8 @@
 
 **Week 5 · DSAW · Universidad de La Sabana**
 
+**Name:** Jose Alejandro Melo 
+
 ## Deployment
 
 🔗 [Ver ConectaNegocio en GitHub Pages](https://dsaw-2026-2.github.io/hw05-javascript-fundamentals-JoseAlejandroMeloM/)
